@@ -1,0 +1,101 @@
+:root {
+    --bg: #020617;
+    --card: rgba(255, 255, 255, 0.12);
+    --text: #e5e7eb;
+    --accent: #22c55e;
+}
+
+.light {
+    --bg: #f8fafc;
+    --card: rgba(255, 255, 255, 0.7);
+    --text: #020617;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toggle {
+    background: var(--card);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.container {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--card);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    padding: 20px;
+    transition: .4s;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.card h2 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.card input,
+.card button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background: var(--accent);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+}
+
+footer span {
+    color: var(--accent);
+}
+
+.socials a {
+    margin: 0 10px;
+    font-size: 22px;
+    color: var(--text);
+    transition: .3s;
+}
+
+.socials a:hover {
+    color: var(--accent);
+}

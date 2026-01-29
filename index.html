@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Projects Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1><i class="fa-solid fa-bolt"></i> Mini Projects Hub</h1>
+        <button class="toggle" onclick="toggleMode()">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+    </header>
+
+    <section class="container">
+
+        <div class="card">
+            <h2><i class="fa-solid fa-clock"></i> Countdown Timer</h2>
+            <input id="countInput" type="number" placeholder="Seconds">
+            <button onclick="startCountdown()">Start</button>
+            <p id="countRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-heart-pulse"></i> BMI Calculator</h2>
+            <input id="w" placeholder="Weight (kg)">
+            <input id="h" placeholder="Height (cm)">
+            <button onclick="calcBMI()">Calculate</button>
+            <p id="bmiRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-hand-holding-dollar"></i> Tip Calculator</h2>
+            <input id="bill" placeholder="Bill Amount">
+            <input id="tip" placeholder="Tip %">
+            <button onclick="calcTip()">Calculate</button>
+            <p id="tipRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-gamepad"></i> Guess Game</h2>
+            <input id="guess" placeholder="1-10">
+            <button onclick="guessNum()">Guess</button>
+            <p id="guessRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-hand-rock"></i> Rock Paper Scissors</h2>
+            <button onclick="rps('rock')">✊ Rock</button>
+            <button onclick="rps('paper')">✋ Paper</button>
+            <button onclick="rps('scissors')">✌ Scissors</button>
+            <p id="rpsRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-wallet"></i> Expense Tracker</h2>
+            <input id="exp" placeholder="Amount">
+            <button onclick="addExp()">Add</button>
+            <p id="expRes" class="result"></p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fa-solid fa-brain"></i> Live Quiz</h2>
+            <p>HTML stands for?</p>
+            <button onclick="quiz(1)">HyperText Markup Language</button>
+            <button onclick="quiz(0)">HighText Machine Language</button>
+            <p id="quizRes" class="result"></p>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Made with ❤️ by <span>Divyansh Sahariya</span></h3>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/YOUR-GITHUB" target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="divyansh777sahariya@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
